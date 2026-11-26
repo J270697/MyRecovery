@@ -3,6 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+
     <title>Contact</title>
 </head>
 <body>
@@ -10,7 +12,9 @@
     <div class="site-brand">MyRecovery</div>
     <nav aria-label="Main Navigation" class="main-nav">
         <ul>
-            <li>
+            <
+            
+            >
                 <a href="index.html"> Dashboard</a>
             </li>
             <li>
@@ -28,53 +32,55 @@
 
     <main>
         <h1>Contact & Support</h1>
-
-        <form>
-            <div class="inputs">
-                <label for="fname">First Name</label>
-                <input type="text" name="fname" id="fname" required>
+        <form action="#" method="post" id="contactForm">
+            <fieldset>
+                
+                <legend>Enquiry Details</legend>
+                <div class="inputs">
+                    <label for="fname">First Name</label>
+                    <input type="text" name="fname" id="fname" required>
+                </div>
+                <div class="inputs">
+                    <label for="lname">Last Name</label>
+                    <input type="text" name="lname" id="lname" required>
+                </div>
+                <div class="inputs">
+                    <label for="email">Email Address</label>
+                    <input type="email" name="email" id="email" required>
+                </div>
+                <div class="inputs">
+                    <label for="phone">Phone Number 
+                        <span class ="tooltip">AU Phone Format: xxxx xxx xxx</span> 
+                    </label>
+                    <input type="tel" name="phone" id="phone" placeholder="0412345678" pattern="[0][4][0-9]{8}" required>
+                </div>
+                <div class="inputs">
+                    <label for="postcode">Postcode</label>
+                    <input type="text" name="postcode" id="postcode" maxlength="4" minlength="4" pattern="[0-9]{4}" required>
+                </div>
+                <div class="inputs">
+                    <label for="enquiryCat">Enquiry Category</label>
+                    <select name="enquiryCat" id="enquiryCat" required>
+                        <option value="">--</option>
+                        <option value="apt">Appointments</option>
+                        <option value="meds">Medications</option>
+                        <option value="gen">General</option>
+                </select>
             </div>
-            <div class="inputs">
-                <label for="lname">Last Name</label>
-                <input type="text" name="lname" id="lname" required>
-            </div>
-            <div class="inputs">
-                <label for="email">Email Address</label>
-                <input type="email" name="email" id="email" required>
-            </div>
-            <div class="inputs">
-                <label for="phone">Phone Number 
-                    <span class ="tooltip">AU Phone Format: xxxx xxx xxx</span> 
-                </label>
-                <input type="tel" name="phone" id="phone" placeholder="0412345678" pattern="[0][4][0-9]{8}" required>
-            </div>
-            <div class="inputs">
-                <label for="postcode">Postcode</label>
-                <input type="text" name="postcode" id="postcode" maxlength="4" minlength="4" pattern="[0-9]{4}" required>
-            </div>
-            <div class="inputs">
-                <label for="enquiryCat">Enquiry Category</label>
-                <select name="enquiryCat" id="enquiryCat" required>
-                    <option value="">--</option>
-                    <option value="apt">Appointments</option>
-                    <option value="meds">Medications</option>
-                    <option value="gen">General</option>
-            </select>
-        </div>
-            <div class="inputs">
-                <label for="message">Message</label>
-                <textarea name="message" id="message" rows="4" cols="50" required></textarea>
-            </div>
-            <div class="inputs">
-                <label for="consent">I understand this is a demonstration form and will not submit real medical information</label>
-                <input type="checkbox" name="consent" id="consent" required>
-            </div>
-            <div class="inputs">
-                <button type="submit" name="submit" id="submit">Send Enquiry</button>
-            </div>
-            
+                <div class="inputs">
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" rows="4" cols="25" required></textarea>
+                </div>
+                <div class="inputs consent-field" >
+                    <input type="checkbox" name="consent" id="consent" required>
+                    <label for="consent">I understand this is a demonstration form and will not submit real medical information</label>  
+                </div>
+                <div class="inputs">
+                    <button type="submit" name="submit" id="submit">Send Enquiry</button>
+                </div>
+            </fieldset>
         </form>
     </main>
-
+<script src="js/main.js"></script>
 </body>
 </html>

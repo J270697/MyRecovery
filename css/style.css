@@ -1,0 +1,90 @@
+header{
+    display: flex;
+    background-color: rgb(5, 64, 122);
+    justify-content: space-between;
+    align-items: center;
+    padding-inline-end: 10px;
+    padding-inline-start: 10px;
+    color: white;
+    border-radius: 10px;
+}
+.main-nav ul{
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.main-nav a{
+    display: flex;
+    padding: 10px;
+    text-decoration: none;
+    color: rgb(254, 254, 254);
+}
+
+a[aria-current="page"] {
+    /* Style the active navigation link */
+    color: rgb(255, 184, 91);
+}
+
+.main-nav a:hover{
+    background-color: rgb(66, 66, 232);
+}
+
+form {
+    /* Width, centring, layout */
+    max-width: 600px;
+    margin-inline: auto;
+    margin-block: 50px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    color: rgb(255,255,255);
+    border-radius: 20px;
+    background-image: linear-gradient(to bottom, rgb(194, 9, 9),blue, purple);
+}
+
+.inputs {
+    /* Arrangement of labels and fields */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.inputs input:not([type="checkbox"]),
+.inputs select,
+.inputs textarea {
+    /* Shared appearance */
+    width: 100%;
+    padding: 10px;
+    font-size: large;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    margin-block-end: 25px;
+    
+}
+
+.consent-field{
+    flex-direction: row;
+    align-items: center;
+    padding: 10px;
+}
+
+
+button[type="submit"] {
+    /* Button styling */
+    padding: 10px;
+    background-color: rgb(123, 72, 210);
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover{
+    background-color: rgb(43, 0, 118);
+    border-color: rgb(164, 255, 255);
+    font-size: large;
+}
