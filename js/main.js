@@ -18,23 +18,23 @@ function submitHandler(event){
     let valid = true;
 
     if(phonePattern.test(phone)){
-        console.log("Valid phone");
+        //console.log("Valid phone");
     } else {
-        console.log("Invalid phone");
+        //console.log("Invalid phone")
         valid = false;
     }
     
     if(emailPattern.test(email)){
-        console.log("Valid email");
+        //console.log("Valid email");
     } else {
-        console.log("Invalid email");
+        //console.log("Invalid email")
         valid = false;
     }
 
     if(postcodePattern.test(postcode)){
         console.log("Valid postcode");
     } else {
-        console.log("Invalid postcode");
+        //console.log("Invalid postcode")
         valid = false;
     }
 
