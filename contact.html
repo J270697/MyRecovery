@@ -12,9 +12,7 @@
     <div class="site-brand">MyRecovery</div>
     <nav aria-label="Main Navigation" class="main-nav">
         <ul>
-            <
-            
-            >
+            <li>
                 <a href="index.html"> Dashboard</a>
             </li>
             <li>
@@ -49,14 +47,18 @@
                     <input type="email" name="email" id="email" required>
                 </div>
                 <div class="inputs">
-                    <label for="phone">Phone Number 
-                        <span class ="tooltip">AU Phone Format: xxxx xxx xxx</span> 
-                    </label>
-                    <input type="tel" name="phone" id="phone" placeholder="0412345678" pattern="[0][4][0-9]{8}" required>
+                    <label for="phone">Phone Number</label>
+                    <input 
+                        type="tel" 
+                        name="phone" 
+                        id="phone" 
+                        placeholder="0412345678" 
+                        title="Enter a 10-digit Australian mobile number starting with 04" 
+                        required>
                 </div>
                 <div class="inputs">
                     <label for="postcode">Postcode</label>
-                    <input type="text" name="postcode" id="postcode" maxlength="4" minlength="4" pattern="[0-9]{4}" required>
+                    <input type="text" name="postcode" id="postcode" maxlength="4" minlength="4" required>
                 </div>
                 <div class="inputs">
                     <label for="enquiryCat">Enquiry Category</label>
@@ -78,6 +80,7 @@
                 <div class="inputs">
                     <button type="submit" name="submit" id="submit">Send Enquiry</button>
                 </div>
+                <p id="formFeedback" role="status" aria-live="polite"></p>
             </fieldset>
         </form>
     </main>

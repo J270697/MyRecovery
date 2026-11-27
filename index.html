@@ -32,9 +32,61 @@
     </header>
 
     <main>
-        <h1>Welcome to MyRecovery!</h1>
+    <h1>Welcome to MyRecovery!</h1>
+    <p>Your personal recovery dashboard.</p>
+    <p>This website contains fictional patient information for demonstration purposes.</p>
+
+    <section class="dashboard-section">
+        <h2>Recovery Overview</h2>
+        <p>Keep track of your recovery activities, appointments and care instructions.</p>
+
+        <h3>My Recovery Plan</h3>
+        <p>Review your discharge instructions, medication information and recommended exercises.</p>
+        <a href="recovery.html">View Recovery Plan</a>
+
+        <h3>Appointments</h3>
+        <p>Review your upcoming appointments and available support contacts.</p>
+        <a href="appointments.html">View Appointments</a>
+    </section>
+
+    <section class="dashboard-section" aria-labelledby="tasksHeading">
+        <h2 id="tasksHeading">Today's Recovery Checklist</h2>
+        <p>Mark each activity as completed when you're finished.</p>
+
+        <ul class="task-list">
+            <li>
+                <span>Check today's medication instructions</span>
+                <button type="button" class="task-toggle" aria-pressed="false">
+                    Mark Complete
+                </button>
+            </li>
+            <li>
+                <span>Complete prescribed recovery exercises</span>
+                <button type="button" class="task-toggle" aria-pressed="false">
+                    Mark Complete
+                </button>
+            </li>
+            <li>
+                <span>Review upcoming appointments</span>
+                <button type="button" class="task-toggle" aria-pressed="false">
+                    Mark Complete
+                </button>
+            </li>
+        </ul>
+
+        <p id="taskSummary" role="status" aria-live="polite">
+            0 of 3 tasks completed
+        </p>
+    </section>
+
+    <section class="dashboard-section">
+        <h2>Need Support?</h2>
+        <p>Have a question about your recovery plan or appointments?</p>
+        <a href="contact.html">Contact Support</a>
+    </section>
     </main>
 
+    <script src="js/dashboard.js"></script>
 </body>
 
 </html>
