@@ -30,7 +30,7 @@
 
     <main>
         <h1>Contact & Support</h1>
-        <form action="#" method="post" id="contactForm">
+        <form action="#" method="post" id="contactForm" novalidate>
             <fieldset>
                 
                 <legend>Enquiry Details</legend>
@@ -47,13 +47,13 @@
                     <input type="email" name="email" id="email" required>
                 </div>
                 <div class="inputs">
-                    <label for="phone">Phone Number</label>
+                    <label for="phone">Phone Number<span class="tooltip" id="phoneTooltip" role="tooltip">Enter a 10-digit Australian mobile number starting with 04 (e.g., 0412345678).</span></label>
                     <input 
                         type="tel" 
                         name="phone" 
                         id="phone" 
                         placeholder="0412345678" 
-                        title="Enter a 10-digit Australian mobile number starting with 04" 
+                        aria-describedby="phoneTooltip" 
                         required>
                 </div>
                 <div class="inputs">
@@ -84,6 +84,8 @@
             </fieldset>
         </form>
     </main>
-<script src="js/main.js"></script>
+<script src="js/utilities.js"></script>
+<script src="js/errorMessages.js"></script>
+<script src="js/register.js"></script>
 </body>
 </html>

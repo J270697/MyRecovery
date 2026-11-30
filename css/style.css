@@ -114,3 +114,59 @@ button[type="submit"]:hover{
     padding: 8px 12px;
     cursor: pointer;
 }
+
+/* Working With Forms: field validation and an accessible phone tooltip. */
+.inputs label[for="phone"] {
+    position: relative;
+}
+
+.tooltip {
+    display: block;
+    position: absolute;
+    visibility: hidden;
+    bottom: calc(100% + 7px);
+    left: 0;
+    z-index: 5;
+    width: max-content;
+    max-width: min(340px, 80vw);
+    padding: 10px 12px;
+    color: #ffffff;
+    background: #17345e;
+    border: 2px solid #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+    font-weight: normal;
+    white-space: normal;
+}
+
+.inputs label.error {
+    color: #fff0b3;
+    font-weight: bold;
+}
+
+.inputs span.error {
+    display: block;
+    margin-top: -20px;
+    margin-bottom: 15px;
+    padding: 8px 10px;
+    background: #580c25;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    border-radius: 5px;
+}
+
+.consent-field span.error {
+    margin: 0;
+}
+
+#formFeedback:not(:empty) {
+    font-weight: bold;
+    padding: 8px 10px;
+    border-radius: 5px;
+    background: rgba(0, 0, 0, 0.35);
+}
+
+button[type="submit"]:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

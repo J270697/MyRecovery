@@ -1,3 +1,4 @@
+/* jshint esversion: 6 */
 // MyRecovery Dashboard - Version 1.0
 
 function initialiseDashboard() {
