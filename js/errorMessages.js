@@ -4,6 +4,9 @@
 
 // This function adds the error message.
 // It takes two arguments: the form element ID and the message.
+/* jshint browser: true, esversion: 6 */
+/* exported addErrorMessage, removeErrorMessage */
+
 function addErrorMessage(id, msg) {
    	'use strict';
     
@@ -62,7 +65,7 @@ function removeErrorMessage(id) {
     if (elem) {
         elem.removeAttribute('aria-invalid');
         var descriptions = (elem.getAttribute('aria-describedby') || '').split(' ');
-        descriptions = descriptions.filter(function(part) { 'use strict'; return part !== id + 'Error'; });
+        descriptions = descriptions.filter(function(part) {return part !== id + 'Error'; });
         if (descriptions.join(' ').trim()) {
             elem.setAttribute('aria-describedby', descriptions.join(' ').trim());
         } else {

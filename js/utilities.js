@@ -1,6 +1,7 @@
 /* jshint browser: true */
 // Script - utilities.js
 // This script defines an object that has some utilitarian functions.
+/* exported U*/
 
 var U = {
 
@@ -15,8 +16,8 @@ var U = {
     // Function for setting the text of an element:
     setText: function(id, message) {
         'use strict';
-        if ( (typeof id == 'string')
-        && (typeof message == 'string') ) {
+        if ((typeof id == 'string') && 
+            (typeof message == 'string')) {
 
             // Get a reference to the element:
             var output = this.$(id);
